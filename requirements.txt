@@ -1,0 +1,7 @@
+# Exact versions the test suite was run with. Ranges live in pyproject.toml.
+PySide6==6.12.1
+mediapipe==1.4.0
+opencv-contrib-python==5.1.0.95
+numpy==2.5.5
+argon2-cffi==25.1.0
+keyring==25.7.0

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# Local application data and runtime files
+data/
+*.db
+*.db-wal
+*.db-shm
+logs/
+*.log
+backups/
+
+# Downloaded pretrained models
+models/*.task
+models/*.tflite
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

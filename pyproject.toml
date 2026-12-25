@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "study-monitor"
+version = "2.3.0"
+description = "Local study-session monitor that uses the camera to measure presence and estimate study activity."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6>=6.7,<7",
+    "mediapipe>=1.4,<2",
+    "opencv-contrib-python>=5.1,<6",
+    "numpy>=2,<3",
+    "argon2-cffi>=23.1,<26",
+    "keyring>=25,<26",
+]
+
+[project.scripts]
+study-monitor = "main:main"
+study-monitor-diagnostics = "app.vision.human_tracking.main:main"
+
+[tool.setuptools]
+py-modules = ["main", "diagnostic"]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+include = ["app*", "assets*", "models*"]
+
+[tool.setuptools.package-data]
+app = ["localization/*.json", "legal/*"]
+assets = ["sounds/*.wav", "icons/*.svg", "icons/lucide/*", "fonts/*"]
+models = ["*.task", "*.tflite", "README.md"]
