@@ -14,6 +14,8 @@ intent, or learning effectiveness.
 The Windows, Linux and macOS version is in this folder. The Android version has its
 own code and instructions in [`android/`](android/README.md).
 
+![Dashboard of Study Monitor with example data](docs/screenshot.webp)
+
 ## Requirements and installation
 
 - Python 3.11 or newer
